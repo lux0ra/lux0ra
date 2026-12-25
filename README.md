@@ -1,6 +1,4 @@
-# luxora
-
-**Vibe-coded dreams, chad-coded nightmares.**
+## luxora
 
 Lightweight tools, self-hosted software, and clean interfaces from Hamburg.
 

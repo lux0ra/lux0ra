@@ -8,14 +8,6 @@ Lightweight tools, self-hosted software, and clean interfaces from Hamburg.
 
 ---
 
-### Projects
-
-| Project | Description | Links |
-| --- | --- | --- |
-| **[claudy](https://github.com/lux0ra/claudy)** | Self-hosted file sharing, media hosting, and Markdown pastes. One Go binary, no Docker required. | [Website](https://claudy.luxora.lol) |
-| **[claudy-website](https://github.com/lux0ra/claudy-website)** | Official website for Claudy with prerendered docs, cached release downloads, and Light/AMOLED themes. | [Repo](https://github.com/lux0ra/claudy-website) |
-| **[crosy](https://github.com/lux0ra/crosy)** | Lightweight crosshair overlay for macOS. | [Page](https://luxora.lol/projects/crosy) |
-
 ### Stack
 
 <p>

@@ -2,7 +2,7 @@
 
 Lightweight tools, self-hosted software, and clean interfaces.
 
-[Website](https://luxora.lol) · [Claudy](https://github.com/lux0ra/claudy) · [Crosy](https://github.com/lux0ra/crosy)
+[Website](https://luxora.lol) · [Claudy](https://github.com/lux0ra/claudy) · [Crosy](https://github.com/lux0ra/crosy) · [Pulse](https://github.com/lux0ra/pulse)
 
 ---
 
